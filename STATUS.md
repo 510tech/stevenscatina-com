@@ -3,8 +3,9 @@
 > Start here. Older notes are history; standing decisions and rules still apply until superseded. Timeline: HISTORY.md.
 
 ## What this is
-Steven's personal founder page, a static single-page site (`index.html` + `assets/`). No build
-step, no framework.
+Steven's personal founder page, a static single-page site (`index.html` + `assets/`). Run
+`node scripts/build.mjs` to copy the page and its two images into the public `dist/` folder.
+Run `node --test` to check the published files and page links.
 
 ## Current state
 - 2026-08-19: Last commit, "Launch on scatina.com" [M: git log, 2026-09-16].
